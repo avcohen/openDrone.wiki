@@ -1,6 +1,6 @@
 ## Game Plan
 
-** Note: ** all frontends should be deployed via github pages
+**Note**: all frontends should be deployed via github pages
 
 1. Sample API clients for your API 
  * non react, super simple examples / visualizations
