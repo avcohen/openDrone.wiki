@@ -10,3 +10,8 @@
  * pick a decent documentation template (css wise)
  * optionally, pull in the README.md from github api (or just get request) to plug in docs content
 3. Redeploying on AWS Lambda / webscript / Webtask
+
+
+** Current Issues **
+1. CORS
+ * Can't make requests... running on same domain (local)
